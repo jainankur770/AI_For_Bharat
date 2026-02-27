@@ -1,0 +1,30 @@
+{
+  "soil_data": {
+    "ph_level": 6.5,
+    "organic_matter_percentage": 2.5,
+    "nitrogen_ppm": 180,
+    "phosphorus_ppm": 25,
+    "potassium_ppm": 150
+  },
+  "location": {
+    "state": "Maharashtra",
+    "district": "Pune",
+    "village": "Baramati"
+  },
+  "crop_type": "Rice",
+  "planting_date": "2024-06-15",
+  "land_area": 2.5,
+  "land_area_unit": "hectares",
+  "crop_history": [
+    {
+      "crop_name": "Wheat",
+      "year": 2023,
+      "season": "Rabi"
+    },
+    {
+      "crop_name": "Cotton",
+      "year": 2022,
+      "season": "Kharif"
+    }
+  ]
+}
